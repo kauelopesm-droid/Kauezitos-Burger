@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kauezitos Burger | Hambúrgueres Artesanais</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container navbar">
+      <a href="#" class="logo">KAUEZITOS <span>BURGER</span></a>
+      <ul class="nav-links">
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="cardapio/cardapio.html">Cardápio</a></li>
+        <li><a href="diferenciais/diferenciais.html">Diferenciais</a></li>
+        <li><a href="contato/contato.html">Contato</a></li>
+      </ul>
+      <div class="header-actions">
+        <button type="button" id="ver-sacola-btn" class="btn btn-bag">Ver sacola (<span id="bag-count">0</span>)</button>
+        <a href="cardapio/cardapio.html" class="btn">Peça Agora</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="badge">Smash & Artesanal na Brasa</span>
+          <h1>O VERDADEIRO SABOR DO <span>KAUEZITOS</span></h1>
+          <p>Blend bovino fresco moído diariamente, pão brioche selado na manteiga e ingredientes selecionados para matar a sua fome de verdade.</p>
+          <div class="hero-actions">
+            <a href="cardapio/cardapio.html" class="btn">Ver Cardápio</a>
+            <a href="contato/contato.html" class="btn btn-outline">Onde Estamos</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80" alt="Hambúrguer artesanal Kauezitos Burger">
+        </div>
+      </div>
+    </section>
+
+    <section id="cardapio" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>OS MAIS PEDIDOS</h2>
+          <p>Escolhidos a dedo pelos nossos clientes</p>
+        </div>
+
+        <div class="menu-grid">
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=700&q=80" alt="Kauezitos Clássico">
+            <div class="card-body">
+              <div class="card-title">
+                <h3>Kauezitos Clássico</h3>
+                <span class="price">R$ 26,90</span>
+              </div>
+              <p>Pão brioche, hambúrguer 160g, queijo cheddar derretido, alface americana, tomate fresco e maionese verde da casa.</p>
+              <button type="button" class="btn pedir-btn" data-name="Kauezitos Clássico" data-price="26.90">Adicionar</button>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?auto=format&fit=crop&w=700&q=80" alt="Duplo Bacon Smash">
+            <div class="card-body">
+              <div class="card-title">
+                <h3>Duplo Bacon Smash</h3>
+                <span class="price">R$ 32,90</span>
+              </div>
+              <p>Dois smash burgers de 90g com crostinha crocante, duplo cheddar, tiras de bacon defumado e molho barbecue rústico.</p>
+              <button type="button" class="btn pedir-btn" data-name="Duplo Bacon Smash" data-price="32.90">Adicionar</button>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1553979459-d2229ba7433b?auto=format&fit=crop&w=700&q=80" alt="Monstro da Casa">
+            <div class="card-body">
+              <div class="card-title">
+                <h3>Monstro da Casa</h3>
+                <span class="price">R$ 36,90</span>
+              </div>
+              <p>Hambúrguer 180g recheado, cebola caramelizada no shoyu, queijo prato, bacon crocante e molho especial Kauezitos.</p>
+              <button type="button" class="btn pedir-btn" data-name="Monstro da Casa" data-price="36.90">Adicionar</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre" class="section differentials">
+      <div class="container diff-grid">
+        <div class="diff-item">
+          <h3>CARNE 100% FRESCA</h3>
+          <p>Nada de congelados. Nosso blend exclusivo é preparado todos os dias para garantir máxima suculência.</p>
+        </div>
+        <div class="diff-item">
+          <h3>MOLHOS ARTESANAIS</h3>
+          <p>Receitas próprias feitas na cozinha da lanchonete, com destaque para a nossa maionese temperada.</p>
+        </div>
+        <div class="diff-item">
+          <h3>ENTREGA RÁPIDA</h3>
+          <p>Embalagens térmicas especiais para o seu lanche chegar quentinho e crocante na sua porta.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="cta-banner">
+          <h2>BATEU AQUELA FOME?</h2>
+          <p>Peça direto pelo nosso WhatsApp e ganhe entrega grátis no primeiro pedido!</p>
+          <a href="https://wa.me/5518996363422" target="_blank" class="btn">Chamar no WhatsApp</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contato">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="#" class="logo">KAUEZITOS <span>BURGER</span></a>
+          <p style="margin-top: 10px;">Hambúrguer artesanal feito com paixão e ingredientes de verdade.</p>
+        </div>
+        <div>
+          <h4>Horário de Funcionamento</h4>
+          <p>Terça a Domingo: 18h30 às 23h30</p>
+          <p>Segunda-feira: Fechado</p>
+        </div>
+        <div>
+          <h4>Endereço & Contato</h4>
+          <p>Rua dos Sabores, 123 - Centro</p>
+          <p>WhatsApp: (18) 99999-9999</p>
+        </div>
+      </div>
+      <div class="copyright">
+        <p>© 2026 Kauezitos Burger. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div id="bag-modal" class="modal-backdrop" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="bag-title">
+      <div class="modal-header">
+        <h2 id="bag-title">SUA SACOLA</h2>
+        <button type="button" id="close-bag-btn" class="modal-close" aria-label="Fechar sacola">×</button>
+      </div>
+      <ul id="bag-list" class="bag-list"></ul>
+      <div class="bag-total">
+        <span>Total</span>
+        <span id="bag-total-price" class="price">R$ 0,00</span>
+      </div>
+      <div class="bag-actions">
+        <button type="button" id="clear-bag-btn" class="btn btn-outline">Limpar</button>
+        <a id="whatsapp-order-btn" href="https://wa.me/5518996363422" target="_blank" class="btn">Finalizar no WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="index.js"></script>
+
+</body>
+</html>

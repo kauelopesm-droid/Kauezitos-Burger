@@ -1,0 +1,320 @@
+:root {
+    --bg-dark: #12100e;
+    --bg-card: #1c1916;
+    --primary: #ff5e14;
+    --primary-hover: #e04a04;
+    --accent: #ffb800;
+    --text-main: #f5f3f0;
+    --text-muted: #a69f98;
+    --border: #2e2924;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: var(--bg-dark);
+    color: var(--text-main);
+    line-height: 1.6;
+}
+
+h1, h2, h3, .logo, .metric-number {
+    font-family: 'Bebas Neue', sans-serif;
+    letter-spacing: 1.5px;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(18, 16, 14, 0.92);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 80px;
+}
+
+.logo {
+    font-size: 2.2rem;
+    color: var(--text-main);
+}
+
+.logo span {
+    color: var(--primary);
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 32px;
+}
+
+.nav-links a {
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: var(--text-muted);
+    transition: color 0.2s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--primary);
+}
+
+.btn {
+    display: inline-block;
+    background-color: var(--primary);
+    color: #fff;
+    font-weight: 700;
+    padding: 12px 26px;
+    border-radius: 8px;
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+.btn:hover {
+    background-color: var(--primary-hover);
+    transform: translateY(-2px);
+}
+
+.page-header {
+    padding: 64px 0 48px;
+    text-align: center;
+    background: radial-gradient(circle at 50% 0%, rgba(255, 94, 20, 0.16), transparent 65%);
+    border-bottom: 1px solid var(--border);
+}
+
+.badge {
+    display: inline-block;
+    background: rgba(255, 184, 0, 0.15);
+    color: var(--accent);
+    font-size: 0.85rem;
+    font-weight: 700;
+    padding: 6px 14px;
+    border-radius: 50px;
+    margin-bottom: 16px;
+    text-transform: uppercase;
+}
+
+.page-header h1 {
+    font-size: 4rem;
+    line-height: 1;
+    margin-bottom: 12px;
+}
+
+.page-header h1 span {
+    color: var(--primary);
+}
+
+.page-header p {
+    color: var(--text-muted);
+    max-width: 580px;
+    margin: 0 auto;
+}
+
+.section {
+    padding: 72px 0;
+}
+
+.metrics-bar {
+    background-color: var(--bg-card);
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+    padding: 44px 0;
+}
+
+.metrics-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 28px;
+    text-align: center;
+}
+
+.metric-number {
+    font-size: 3.1rem;
+    line-height: 1;
+    color: var(--accent);
+    margin-bottom: 6px;
+}
+
+.metric-label {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+}
+
+.diff-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 24px;
+}
+
+.diff-card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 28px;
+    transition: transform 0.25s, border-color 0.25s;
+}
+
+.diff-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--primary);
+}
+
+.diff-tag {
+    display: inline-block;
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 10px;
+}
+
+.diff-card h2 {
+    font-size: 1.9rem;
+    color: var(--text-main);
+    margin-bottom: 10px;
+}
+
+.diff-card p {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+}
+
+.process-section {
+    background-color: var(--bg-card);
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 48px;
+}
+
+.section-header h2 {
+    font-size: 3rem;
+    margin-bottom: 8px;
+}
+
+.section-header p {
+    color: var(--text-muted);
+}
+
+.process-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 24px;
+}
+
+.step-card {
+    background-color: var(--bg-dark);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 24px;
+}
+
+.step-num {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 2.2rem;
+    color: var(--primary);
+    line-height: 1;
+    margin-bottom: 10px;
+}
+
+.step-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 8px;
+}
+
+.step-card p {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+
+.cta-banner {
+    background: linear-gradient(135deg, var(--primary), #b83800);
+    border-radius: 20px;
+    padding: 52px 36px;
+    text-align: center;
+}
+
+.cta-banner h2 {
+    font-size: 3.1rem;
+    margin-bottom: 10px;
+    color: #fff;
+}
+
+.cta-banner p {
+    color: rgba(255, 255, 255, 0.92);
+    margin-bottom: 24px;
+    font-size: 1.05rem;
+}
+
+.cta-banner .btn {
+    background-color: var(--bg-dark);
+    color: #fff;
+}
+
+.cta-banner .btn:hover {
+    background-color: #24201c;
+}
+
+footer {
+    border-top: 1px solid var(--border);
+    padding: 48px 0 24px;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 32px;
+    margin-bottom: 40px;
+}
+
+.footer-grid h4 {
+    color: var(--text-main);
+    margin-bottom: 12px;
+    font-size: 1rem;
+}
+
+.copyright {
+    text-align: center;
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+}
+
+@media (max-width: 768px) {
+    .nav-links {
+    display: none;
+    }
+
+    .page-header h1 {
+    font-size: 3rem;
+    }
+}

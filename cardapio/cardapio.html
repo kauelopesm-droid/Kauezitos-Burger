@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cardápio | Kauezitos Burger</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="cardapio.css">
+  <style>
+    
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container navbar">
+      <a href="index.html" class="logo">KAUEZITOS <span>BURGER</span></a>
+      <ul class="nav-links">
+        <li><a href="../index.html">Início</a></li>
+        <li><a href="cardapio.html" class="active">Cardápio</a></li>
+        <li><a href="../diferenciais/diferenciais.html">Diferenciais</a></li>
+        <li><a href="../contato/contato.html">Contato</a></li>
+      </ul>
+      <div class="header-actions">
+        <button type="button" id="ver-sacola-btn" class="btn btn-bag">Ver sacola (<span id="bag-count">0</span>)</button>
+        <a href="#lanches" class="btn">Peça Agora</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-header">
+    <div class="container">
+      <span class="badge">Feito na Hora</span>
+      <h1>NOSSO <span>CARDÁPIO</span></h1>
+      <p>Escolha seu burger favorito, monte seu combo com acompanhamentos crocantes e finalize com nossas sobremesas artesanais.</p>
+      <div class="category-tabs">
+        <a href="#lanches" class="tab-link">Lanches</a>
+        <a href="#acompanhamentos" class="tab-link">Acompanhamentos</a>
+        <a href="#sobremesas" class="tab-link">Sobremesas</a>
+        <a href="#bebidas" class="tab-link">Bebidas</a>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <section id="lanches" class="menu-section">
+      <div class="container">
+        <div class="category-header">
+          <h2>LANCHES ARTESANAIS</h2>
+          <span>Todos acompanham maionese verde da casa</span>
+        </div>
+
+        <div class="menu-grid">
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=700&q=80" alt="Kauezitos Clássico">
+            <div class="card-body">
+              <div class="card-title">
+                <h3>Kauezitos Clássico</h3>
+                <span class="price">R$ 26,90</span>
+              </div>
+              <p>Pão brioche selado, hambúrguer 160g, queijo cheddar derretido, alface americana, tomate fresco e maionese da casa.</p>
+              <button type="button" class="btn pedir-btn" data-name="Kauezitos Clássico" data-price="26.90">Adicionar</button>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?auto=format&fit=crop&w=700&q=80" alt="Duplo Bacon Smash">
+            <div class="card-body">
+              <div class="card-title">
+                <h3>Duplo Bacon Smash</h3>
+                <span class="price">R$ 32,90</span>
+              </div>
+              <p>Dois smash burgers de 90g prensados na chapa, duplo cheddar, tiras de bacon defumado e molho barbecue rústico.</p>
+              <button type="button" class="btn pedir-btn" data-name="Duplo Bacon Smash" data-price="32.90">Adicionar</button>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1553979459-d2229ba7433b?auto=format&fit=crop&w=700&q=80" alt="Monstro da Casa">
+            <div class="card-body">
+              <div class="card-title">
+                <h3>Monstro da Casa</h3>
+                <span class="price">R$ 36,90</span>
+              </div>
+              <p>Hambúrguer 180g, cebola caramelizada no shoyu, queijo prato, bacon crocante e molho especial Kauezitos.</p>
+              <button type="button" class="btn pedir-btn" data-name="Monstro da Casa" data-price="36.90">Adicionar</button>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=700&q=80" alt="Cheddar Melt Supreme">
+            <div class="card-body">
+              <div class="card-title">
+                <h3>Cheddar Melt Supreme</h3>
+                <span class="price">R$ 34,90</span>
+              </div>
+              <p>Pão australiano, hambúrguer 160g, piscina de creme de cheddar inglês e farofa crocante de bacon.</p>
+              <button type="button" class="btn pedir-btn" data-name="Cheddar Melt Supreme" data-price="34.90">Adicionar</button>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1615297928064-24977384d0da?auto=format&fit=crop&w=700&q=80" alt="Crispy Chicken Burger">
+            <div class="card-body">
+              <div class="card-title">
+                <h3>Crispy Chicken</h3>
+                <span class="price">R$ 28,90</span>
+              </div>
+              <p>Sobrecoxa de frango empanada super crocante, queijo mussarela, picles artesanal e molho honey mustard.</p>
+              <button type="button" class="btn pedir-btn" data-name="Crispy Chicken" data-price="28.90">Adicionar</button>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1520072959219-c595dc870360?auto=format&fit=crop&w=700&q=80" alt="Veggie Futuro">
+            <div class="card-body">
+              <div class="card-title">
+                <h3>Kauezitos Veggie</h3>
+                <span class="price">R$ 29,90</span>
+              </div>
+              <p>Hambúrguer artesanal de grão-de-bico e cogumelos 150g, queijo prato, rúcula, tomate seco e aioli de alho assado.</p>
+              <button type="button" class="btn pedir-btn" data-name="Kauezitos Veggie" data-price="29.90">Adicionar</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="acompanhamentos" class="menu-section">
+      <div class="container">
+        <div class="category-header">
+          <h2>ACOMPANHAMENTOS</h2>
+          <span>Porções individuais e para dividir</span>
+        </div>
+
+        <div class="menu-grid">
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1576107232684-1279f390859f?auto=format&fit=crop&w=700&q=80" alt="Batata Rústica">
+            <div class="card-body">
+              <div class="card-title">
+                <h3>Batata Rústica</h3>
+                <span class="price">R$ 16,90</span>
+              </div>
+              <p>Batatas cortadas com casca, fritas até ficarem douradas e temperadas com páprica defumada, alecrim e sal fino.</p>
+              <button type="button" class="btn pedir-btn" data-name="Batata Rústica" data-price="16.90">Adicionar</button>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1585109649139-366815a0d713?auto=format&fit=crop&w=700&q=80" alt="Fritas Cheddar e Bacon">
+            <div class="card-body">
+              <div class="card-title">
+                <h3>Fritas Cheddar & Bacon</h3>
+                <span class="price">R$ 24,90</span>
+              </div>
+              <p>Porção generosa de batatas palito crocantes cobertas com cheddar cremoso derretido e cubos de bacon.</p>
+              <button type="button" class="btn pedir-btn" data-name="Fritas Cheddar & Bacon" data-price="24.90">Adicionar</button>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1639024471283-03518883512d?auto=format&fit=crop&w=700&q=80" alt="Onion Rings">
+            <div class="card-body">
+              <div class="card-title">
+                <h3>Onion Rings (12 un.)</h3>
+                <span class="price">R$ 19,90</span>
+              </div>
+              <p>Anéis de cebola empanados na farinha panko, sequinhos e crocantes. Acompanha molho barbecue da casa.</p>
+              <button type="button" class="btn pedir-btn" data-name="Onion Rings (12 un.)" data-price="19.90">Adicionar</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobremesas" class="menu-section">
+      <div class="container">
+        <div class="category-header">
+          <h2>SOBREMESAS</h2>
+          <span>Para fechar com chave de ouro</span>
+        </div>
+
+        <div class="menu-grid">
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=700&q=80" alt="Milkshake de Ovomaltine">
+            <div class="card-body">
+              <div class="card-title">
+                <h3>Milkshake Ovomaltine</h3>
+                <span class="price">R$ 18,90</span>
+              </div>
+              <p>400ml de sorvete de creme batido com muito Ovomaltine crocante, calda de chocolate e chantilly.</p>
+              <button type="button" class="btn pedir-btn" data-name="Milkshake Ovomaltine" data-price="18.90">Adicionar</button>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=700&q=80" alt="Brownie com Sorvete">
+            <div class="card-body">
+              <div class="card-title">
+                <h3>Brownie Kauezitos</h3>
+                <span class="price">R$ 19,90</span>
+              </div>
+              <p>Brownie de chocolate meio amargo servido quentinho com bola de sorvete de creme e calda de caramelo salgado.</p>
+              <button type="button" class="btn pedir-btn" data-name="Brownie Kauezitos" data-price="19.90">Adicionar</button>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1624353365286-3f8d62daad51?auto=format&fit=crop&w=700&q=80" alt="Petit Gateau">
+            <div class="card-body">
+              <div class="card-title">
+                <h3>Petit Gateau</h3>
+                <span class="price">R$ 21,90</span>
+              </div>
+              <p>Bolinho de chocolate com casquinha assada, recheio cremoso derretido e sorvete de baunilha.</p>
+              <button type="button" class="btn pedir-btn" data-name="Petit Gateau" data-price="21.90">Adicionar</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="bebidas" class="menu-section" style="border-bottom: none;">
+      <div class="container">
+        <div class="category-header">
+          <h2>BEBIDAS</h2>
+          <span>Geladas na temperatura ideal</span>
+        </div>
+
+        <div class="drinks-grid">
+          <div class="drink-item">
+            <div class="drink-info">
+              <h3>Refrigerante Lata</h3>
+              <p>Coca-Cola, Guaraná Antarctica, Sprite ou Fanta (350ml)</p>
+            </div>
+            <div class="drink-actions">
+              <span class="price">R$ 6,50</span>
+              <button type="button" class="btn pedir-btn" data-name="Refrigerante Lata" data-price="6.50">Adicionar</button>
+            </div>
+          </div>
+
+          <div class="drink-item">
+            <div class="drink-info">
+              <h3>Suco Natural (500ml)</h3>
+              <p>Laranja, Limão Suíço, Abacaxi com Hortelã ou Maracujá</p>
+            </div>
+            <div class="drink-actions">
+              <span class="price">R$ 10,90</span>
+              <button type="button" class="btn pedir-btn" data-name="Suco Natural (500ml)" data-price="10.90">Adicionar</button>
+            </div>
+          </div>
+
+          <div class="drink-item">
+            <div class="drink-info">
+              <h3>Pink Lemonade</h3>
+              <p>Limonada artesanal refrescante com xarope de frutas vermelhas (400ml)</p>
+            </div>
+            <div class="drink-actions">
+              <span class="price">R$ 12,90</span>
+              <button type="button" class="btn pedir-btn" data-name="Pink Lemonade" data-price="12.90">Adicionar</button>
+            </div>
+          </div>
+
+          <div class="drink-item">
+            <div class="drink-info">
+              <h3>H2OH! Limoneto</h3>
+              <p>Garrafa 500ml bem gelada</p>
+            </div>
+            <div class="drink-actions">
+              <span class="price">R$ 7,50</span>
+              <button type="button" class="btn pedir-btn" data-name="H2OH! Limoneto" data-price="7.50">Adicionar</button>
+            </div>
+          </div>
+
+          <div class="drink-item">
+            <div class="drink-info">
+              <h3>Chá Gelado Matte</h3>
+              <p>Limão ou Pêssego (450ml)</p>
+            </div>
+            <div class="drink-actions">
+              <span class="price">R$ 7,90</span>
+              <button type="button" class="btn pedir-btn" data-name="Chá Gelado Matte" data-price="7.90">Adicionar</button>
+            </div>
+          </div>
+
+          <div class="drink-item">
+            <div class="drink-info">
+              <h3>Água Mineral</h3>
+              <p>Com gás ou sem gás (500ml)</p>
+            </div>
+            <div class="drink-actions">
+              <span class="price">R$ 4,50</span>
+              <button type="button" class="btn pedir-btn" data-name="Água Mineral" data-price="4.50">Adicionar</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section">
+      <div class="container">
+        <div class="cta-banner">
+          <h2>ESCOLHEU O SEU PEDIDO?</h2>
+          <p>Envie sua lista pelo WhatsApp agora mesmo e receba quentinho em casa!</p>
+          <a id="banner-whatsapp-btn" href="https://wa.me/5518996363422" target="_blank" class="btn">Fazer Pedido no WhatsApp</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contato">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="../index.html" class="logo">KAUEZITOS <span>BURGER</span></a>
+          <p style="margin-top: 10px;">Hambúrguer artesanal feito com paixão e ingredientes de verdade.</p>
+        </div>
+        <div>
+          <h4>Horário de Funcionamento</h4>
+          <p>Terça a Domingo: 18h30 às 23h30</p>
+          <p>Segunda-feira: Fechado</p>
+        </div>
+        <div>
+          <h4>Endereço & Contato</h4>
+          <p>Rua dos Sabores, 123 - Centro</p>
+          <p>WhatsApp: (18) 99999-9999</p>
+        </div>
+      </div>
+      <div class="copyright">
+        <p>© 2026 Kauezitos Burger. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div id="bag-modal" class="modal-backdrop" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="bag-title">
+      <div class="modal-header">
+        <h2 id="bag-title">SUA SACOLA</h2>
+        <button type="button" id="close-bag-btn" class="modal-close" aria-label="Fechar sacola">×</button>
+      </div>
+      <ul id="bag-list" class="bag-list"></ul>
+      <div class="checkout-fields">
+        <input type="text" id="customer-name" placeholder="Seu nome">
+        <select id="payment-method">
+          <option value="">Pagamento</option>
+          <option value="PIX">PIX</option>
+          <option value="Cartão">Cartão</option>
+          <option value="Dinheiro">Dinheiro</option>
+        </select>
+        <input type="text" id="customer-address" class="full-width" placeholder="Endereço completo">
+        <input type="text" id="order-notes" class="full-width" placeholder="Observações (ex.: sem cebola)">
+      </div>
+      <div class="bag-total">
+        <span>Total</span>
+        <span id="bag-total-price" class="price">R$ 0,00</span>
+      </div>
+      <div class="bag-actions">
+        <button type="button" id="clear-bag-btn" class="btn btn-outline">Limpar</button>
+        <a id="whatsapp-order-btn" href="https://wa.me/5518996363422" target="_blank" class="btn">Finalizar no WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="cardapio.js"></script>
+
+</body>
+</html>

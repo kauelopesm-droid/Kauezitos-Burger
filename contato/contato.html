@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contato | Kauezitos Burger</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="contato.css">
+  <link rel="shortcut icon" href="../hamburger.ico" type="image/x-icon">
+</head>
+<body>
+
+  <header>
+    <div class="container navbar">
+      <a href="../index.html" class="logo">KAUEZITOS <span>BURGER</span></a>
+      <ul class="nav-links">
+        <li><a href="../index.html">Início</a></li>
+        <li><a href="../cardapio/cardapio.html">Cardápio</a></li>
+        <li><a href="../diferenciais/diferenciais.html">Diferenciais</a></li>
+        <li><a href="contato.html" class="active">Contato</a></li>
+      </ul>
+      <a href="../cardapio/cardapio.html" class="btn">Peça Agora</a>
+    </div>
+  </header>
+
+  <section class="page-header">
+    <div class="container">
+      <span class="badge">Atendimento & Delivery</span>
+      <h1>FALE COM A <span>GENTE</span></h1>
+      <p>Dúvidas sobre pedidos, reservas para grupos, parcerias ou sugestões? Mande uma mensagem ou chame no WhatsApp.</p>
+    </div>
+  </section>
+
+  <main>
+    <section class="contact-section">
+      <div class="container contact-grid">
+        <div class="info-stack">
+          <div class="info-card">
+            <h2>ENDEREÇO</h2>
+            <p>Rua dos Sabores, 123 - Centro<br>Birigui - SP, 16200-000</p>
+            <a href="#mapa" class="link-inline">Ver no mapa</a>
+          </div>
+
+          <div class="info-card">
+            <h2>WHATSAPP & TELEFONE</h2>
+            <p>(18) 99999-9999<br>Pedidos rápidos e suporte ao cliente</p>
+            <a href="https://wa.me/5518996363422" target="_blank" class="link-inline">Iniciar conversa</a>
+          </div>
+
+          <div class="info-card">
+            <h2>HORÁRIO DE FUNCIONAMENTO</h2>
+            <p>Terça a Domingo: 18h30 às 23h30<br>Segunda-feira: Fechado</p>
+          </div>
+
+          <div class="info-card">
+            <h2>E-MAIL & REDES</h2>
+            <p>contato@kauezitosburger.com.br<br>@kauezitosburger</p>
+          </div>
+        </div>
+
+        <div class="form-card">
+          <h2>ENVIE UMA MENSAGEM</h2>
+          <p>Respondemos o mais rápido possível durante o horário de funcionamento.</p>
+
+          <form action="#" method="post">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="nome">Seu nome</label>
+                <input type="text" id="nome" name="nome" placeholder="Ex.: Kauê Silva" required>
+              </div>
+              <div class="form-group">
+                <label for="telefone">WhatsApp</label>
+                <input type="tel" id="telefone" name="telefone" placeholder="(18) 99999-9999" required>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" placeholder="voce@email.com">
+              </div>
+              <div class="form-group">
+                <label for="assunto">Assunto</label>
+                <select id="assunto" name="assunto">
+                  <option value="pedido">Dúvida sobre pedido</option>
+                  <option value="reserva">Mesa / Grupo</option>
+                  <option value="feedback">Elogio ou sugestão</option>
+                  <option value="parceria">Parceria / Eventos</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="mensagem">Mensagem</label>
+              <textarea id="mensagem" name="mensagem" placeholder="Escreva sua mensagem aqui..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn">Enviar Mensagem</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section id="mapa" class="map-section">
+      <div class="container">
+        <div class="map-card">
+          <div class="map-header">
+            <h2>ONDE ESTAMOS</h2>
+            <span>Birigui - SP</span>
+          </div>
+          <iframe
+            class="map-frame"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=-50.365%2C-21.305%2C-50.315%2C-21.275&layer=mapnik"
+            title="Mapa de localização do Kauezitos Burger em Birigui"
+            loading="lazy">
+          </iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="../index.html" class="logo">KAUEZITOS <span>BURGER</span></a>
+          <p style="margin-top: 10px;">Hambúrguer artesanal feito com paixão e ingredientes de verdade.</p>
+        </div>
+        <div>
+          <h4>Horário de Funcionamento</h4>
+          <p>Terça a Domingo: 18h30 às 23h30</p>
+          <p>Segunda-feira: Fechado</p>
+        </div>
+        <div>
+          <h4>Endereço & Contato</h4>
+          <p>Rua dos Sabores, 123 - Centro</p>
+          <p>WhatsApp: (18) 99999-9999</p>
+        </div>
+      </div>
+      <div class="copyright">
+        <p>© 2026 Kauezitos Burger. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+  <script src="contato.js"></script>
+</body>
+</html>
