@@ -2,6 +2,74 @@ const STORAGE_KEY = 'kauezitos_sacola';
 const WHATSAPP_NUMBER = '5518996363422';
 
 const pedirButtons = document.querySelectorAll('.pedir-btn');
+const optionModal = document.getElementById('option-modal');
+const optionTitleEl = document.getElementById('option-modal-title');
+const optionChoicesEl = document.getElementById('option-choices');
+const closeOptionBtn = document.getElementById('close-option-btn');
+const cancelOptionBtn = document.getElementById('cancel-option-btn');
+const confirmOptionBtn = document.getElementById('confirm-option-btn');
+
+let pendingDrink = null;
+
+function openDrinkOptionModal(name, price, optionsString) {
+  const options = optionsString.split('|').map((opt) => opt.trim()).filter(Boolean);
+  if (!options.length) {
+    addProductToBag(name, price);
+    if (typeof renderBag === 'function') renderBag();
+    return;
+  }
+
+  pendingDrink = { name, price: Number(price) };
+  optionTitleEl.textContent = `ESCOLHA: ${name.toUpperCase()}`;
+
+  optionChoicesEl.innerHTML = options
+    .map(
+      (opt, index) => `
+        <label style="display: flex; align-items: center; gap: 8px; padding: 8px 0; cursor: pointer;">
+          <input type="radio" name="drink-option" value="${opt}" ${index === 0 ? 'checked' : ''}>
+          <span>${opt}</span>
+        </label>
+      `
+    )
+    .join('');
+
+  optionModal.setAttribute('aria-hidden', 'false');
+  optionModal.classList.add('open');
+}
+
+function closeDrinkOptionModal() {
+  pendingDrink = null;
+  optionModal.setAttribute('aria-hidden', 'true');
+  optionModal.classList.remove('open');
+}
+
+pedirButtons.forEach((btn) => {
+  btn.addEventListener('click', (event) => {
+    const options = btn.dataset.options;
+    if (!options) return; // Mantém o comportamento normal dos demais itens
+
+    event.stopImmediatePropagation();
+    openDrinkOptionModal(btn.dataset.name, btn.dataset.price, options);
+  }, true);
+});
+
+confirmOptionBtn?.addEventListener('click', () => {
+  if (!pendingDrink) return;
+  const selected = optionChoicesEl.querySelector('input[name="drink-option"]:checked');
+  const chosenLabel = selected ? selected.value : '';
+  const finalName = chosenLabel ? `${pendingDrink.name} - ${chosenLabel}` : pendingDrink.name;
+
+  addProductToBag(finalName, pendingDrink.price);
+  if (typeof renderBag === 'function') renderBag();
+  closeDrinkOptionModal();
+});
+
+closeOptionBtn?.addEventListener('click', closeDrinkOptionModal);
+cancelOptionBtn?.addEventListener('click', closeDrinkOptionModal);
+
+optionModal?.addEventListener('click', (event) => {
+  if (event.target === optionModal) closeDrinkOptionModal();
+});
 const verSacolaBtn = document.getElementById('ver-sacola-btn');
 const bagCountEl = document.getElementById('bag-count');
 const bagModal = document.getElementById('bag-modal');
